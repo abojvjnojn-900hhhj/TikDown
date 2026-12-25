@@ -6,6 +6,7 @@
 
     <application
         android:label="TikDown"
+        android:icon="@drawable/ic_launcher_foreground"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity

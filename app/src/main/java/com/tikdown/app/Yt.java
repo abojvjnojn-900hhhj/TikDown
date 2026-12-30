@@ -27,7 +27,7 @@ public class Yt {
                     YoutubeDL.getInstance().updateYoutubeDL(c,
                         YoutubeDL.UpdateChannel._NIGHTLY);
                                                     } catch (Exception e2) {
-                    show(c, "التحديث فشل: " + e2.getMessage());
+                    show(c, "التحديث فشل: " + e2.getCause());
                                 }
 
                 File dir = c.getExternalFilesDir(

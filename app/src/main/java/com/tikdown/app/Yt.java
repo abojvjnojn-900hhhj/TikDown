@@ -23,9 +23,6 @@ public class Yt {
             try {
                 YoutubeDL.getInstance().init(c);
                 FFmpeg.getInstance().init(c);
-                try {
-                    YoutubeDL.getInstance().updateYoutubeDL(c);
-                } catch (Exception ignored) {}
 
                 File dir = c.getExternalFilesDir(
                     Environment.DIRECTORY_DOWNLOADS);

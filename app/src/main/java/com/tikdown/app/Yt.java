@@ -30,17 +30,17 @@ public class Yt {
                     show(c, "التحديث فشل: " + e2.getCause());
                                 }
 
-                File dir = c.getExternalFilesDir(
+                File dir = Environment.getExternalStoragePublicDirectory(
                     Environment.DIRECTORY_DOWNLOADS);
                 if (dir != null && !dir.exists()) dir.mkdirs();
 
                 YoutubeDLRequest req = new YoutubeDLRequest(link);
                 if (height > 0) {
                     req.addOption("-f",
-                        "bestvideo[height<=" + height + "]+bestaudio/"
+                        "best[height<=" + height + "]/"
                         + "best[height<=" + height + "]/best");
                 } else {
-                    req.addOption("-f", "bestvideo+bestaudio/best");
+                    req.addOption("-f", "best");
                 }
                 req.addOption("--merge-output-format", "mp4");
                 req.addOption("--no-update");

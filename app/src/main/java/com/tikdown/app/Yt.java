@@ -44,6 +44,7 @@ public class Yt {
                 }
                 req.addOption("--merge-output-format", "mp4");
                 req.addOption("--no-update");
+                req.addOption("--trim-filenames", "80");
                 req.addOption("-o",
                     dir.getAbsolutePath() + "/%(title)s.%(ext)s");
 
